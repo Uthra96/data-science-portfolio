@@ -1,0 +1,5 @@
+# downloaded raw data and the built database stay off GitHub
+# (rebuild with: python src/download_data.py && python src/build_database.py)
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
